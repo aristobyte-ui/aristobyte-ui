@@ -94,7 +94,7 @@ yarn format
 
 - **Main Branch:** `master` (stable production-ready code)
 - **Development Branches:** `feature/<feature-name>` or `bugfix/<issue-name>`
-- **Pull Requests:** Target `main` or a feature branch as specified
+- **Pull Requests:** Target `master` unless maintainers specify another branch
 
 All PRs should pass tests and CI checks before being merged.
 
